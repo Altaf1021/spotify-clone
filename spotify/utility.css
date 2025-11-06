@@ -1,0 +1,62 @@
+.flex{
+    display: flex;
+}
+.justify-content{
+    justify-content: center;
+}
+.items-center{
+    align-items: center;
+}
+.border{
+    border: 2px solid red;
+}
+
+
+.home ul li {
+    display: flex;
+    list-style: none;
+    width: 15px;
+    gap: 15px;
+    padding-top: 14px;
+    font-weight: 700;
+}
+.bg-grey{
+    background-color: #191919;
+    color: white;
+}
+.bg-black{
+    background-color: #000000;
+    color: white;
+}
+.invert{
+    filter: invert(1);
+}
+.rounded{
+    border-radius: 8px;
+}
+.m-1{
+    margin: 3px;
+}
+.heading{
+    padding: 10px;
+    display: flex;
+    width: 100%;
+    gap: 9px;
+    padding-top: 9px;
+    font-weight: 700;
+    align-items: center;
+    font-size: 13px;
+}
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #2f2e2e;
+    border-radius: 6px;
+}
+
